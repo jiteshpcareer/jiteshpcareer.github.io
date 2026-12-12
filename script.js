@@ -37,7 +37,7 @@
 
   // --- Typing effect (simple) ---
   const typedEl = qs('#typed');
-  const typedText = ['Data Analyst', 'SQL & Power BI Enthusiast', 'Cloud Explorer'];
+  const typedText = ['Data Analyst', 'SQL & Power BI', 'Data Quality & Reporting'];
   let tIndex = 0, charIndex = 0, isDeleting = false;
 
   function typeLoop() {
@@ -76,19 +76,14 @@
   // project details data (simple map). You can expand these with images & links.
   const projectData = {
     1: {
-      title: 'Learning Compass',
-      body: `<p>Comprehensive platform to help migrant families navigate the Victorian education system. Data architecture (MySQL), ETL pipelines, and interactive visualisations.</p>
-             <p><strong>Tech:</strong> MySQL, AWS Amplify, ReactJS, Python (ETL)</p>`
+      title: 'Azure Data Engineering End-to-End Project',
+      body: `<p>Designed end-to-end ETL pipelines using Azure Data Factory, transformed datasets with Databricks (PySpark), and built analytical datasets using SQL. Implemented data validation and governance checks across the data lifecycle.</p>
+             <p><strong>Tech:</strong> Azure Data Factory, Databricks, PySpark, SQL</p>`
     },
     2: {
-      title: 'Retail Operations Dashboard',
-      body: `<p>Power BI dashboards to monitor KPIs, sales trends and inventory — helped improve operations by ~15%.</p>
-             <p><strong>Tech:</strong> Power BI, SQL Server</p>`
-    },
-    3: {
-      title: 'Healthcare Data Integration',
-      body: `<p>ETL and SQL solutions to integrate EMR datasets across providers. Improved data integrity and reporting reliability.</p>
-             <p><strong>Tech:</strong> SQL, ETL Pipelines</p>`
+      title: 'The Learning Compass — Monash Capstone',
+      body: `<p>Delivered a data platform supporting migrant families, developing 6+ dashboards and 10+ features. Integrated 5+ government datasets into MySQL on AWS RDS and built backend data workflows. The platform supported decision-making for 200+ users.</p>
+             <p><strong>Tech:</strong> MySQL, AWS RDS, Lambda, API Gateway, ETL, Agile Scrum</p>`
     }
   };
 
@@ -135,7 +130,7 @@
     const subject = encodeURIComponent(`Website message from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
     // mailto fallback
-    window.location.href = `mailto:jiteshpurohitcareer@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:jiteeshpurohitcareer@gmail.com?subject=${subject}&body=${body}`;
   };
 
   // set footer year
